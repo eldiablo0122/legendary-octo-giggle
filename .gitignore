@@ -1,0 +1,23 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Local accounting data and generated reports
+*.db
+*.sqlite
+*.sqlite3
+backups/
+exports/*.csv
+
+# Python and local workspace files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

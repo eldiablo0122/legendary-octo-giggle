@@ -1,0 +1,4 @@
+# Core application uses only the Python standard library (Tkinter + sqlite3).
+# Optional packages enable native Excel and PDF reports:
+openpyxl>=3.1
+reportlab>=4.0
